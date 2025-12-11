@@ -1,0 +1,30 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:            Stock_Price   R-squared:                       0.934
+Model:                            OLS   Adj. R-squared:                  0.903
+Method:                 Least Squares   F-statistic:                     30.42
+Date:                Fri, 12 Dec 2025   Prob (F-statistic):           6.31e-07
+Time:                        00:50:44   Log-Likelihood:                -79.344
+No. Observations:                  20   AIC:                             172.7
+Df Residuals:                      13   BIC:                             179.7
+Df Model:                           6                                         
+Covariance Type:            nonrobust                                         
+==================================================================================
+                     coef    std err          t      P>|t|      [0.025      0.975]
+----------------------------------------------------------------------------------
+const              1.2738     17.906      0.071      0.944     -37.410      39.957
+Revenue            2.5092      9.185      0.273      0.789     -17.334      22.352
+Net_Income       135.8637     74.020      1.836      0.089     -24.046     295.774
+EPS             -177.1664     93.231     -1.900      0.080    -378.579      24.247
+Debt_to_Equity   -57.7667     25.814     -2.238      0.043    -113.534      -1.999
+RD_Expense        30.5432     51.616      0.592      0.564     -80.967     142.053
+Market_Return      0.2785      0.215      1.295      0.218      -0.186       0.743
+==============================================================================
+Omnibus:                        2.203   Durbin-Watson:                   1.046
+Prob(Omnibus):                  0.332   Jarque-Bera (JB):                1.566
+Skew:                           0.675   Prob(JB):                        0.457
+Kurtosis:                       2.758   Cond. No.                         929.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
